@@ -1,4 +1,4 @@
-apache-beam==2.58.1
+apache-beam==2.69.0
 google-ads==28.0.0
 google-api-python-client==2.133.0
 google-cloud-bigquery==3.24.0
